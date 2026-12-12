@@ -1,0 +1,36 @@
+{
+  "scholar_id": "1tzlO0YAAAAJ",
+  "name": "Ruipeng Han",
+  "citedby": 3,
+  "publications": {
+    "1tzlO0YAAAAJ:9yKSN-GCB0IC": {
+      "author_pub_id": "1tzlO0YAAAAJ:9yKSN-GCB0IC",
+      "bib": {
+        "title": "A novel heterogeneous computing middleware for mobile ai services"
+      },
+      "num_citations": 2
+    },
+    "1tzlO0YAAAAJ:2osOgNQ5qMEC": {
+      "author_pub_id": "1tzlO0YAAAAJ:2osOgNQ5qMEC",
+      "bib": {
+        "title": "Agentic metaverse services: A new as-a-service paradigm"
+      },
+      "num_citations": 1
+    },
+    "1tzlO0YAAAAJ:qjMakFHDy7sC": {
+      "author_pub_id": "1tzlO0YAAAAJ:qjMakFHDy7sC",
+      "bib": {
+        "title": "TriSA: Tri-Type Hypergraph Semantic Alignment for Metaverse Service Paradigm and Recommendation"
+      },
+      "num_citations": 0
+    },
+    "1tzlO0YAAAAJ:UeHWp8X0CEIC": {
+      "author_pub_id": "1tzlO0YAAAAJ:UeHWp8X0CEIC",
+      "bib": {
+        "title": "The LLM-Based Metaverse Services for English Tutoring with Virtual-Physical Multimodal Fusion"
+      },
+      "num_citations": 0
+    }
+  },
+  "updated": "2026-12-12T01:00:59.764870+00:00"
+}
